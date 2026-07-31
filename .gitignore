@@ -1,0 +1,18 @@
+# Build artifacts
+chip8
+*.o
+
+# Windows artifacts
+*.exe
+Thumbs.db
+Desktop.ini
+
+# Editor clutter
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ROMs (large binaries, redistributing is legally murky)
+roms/
